@@ -91,7 +91,7 @@
                 @else
                     <i class="fas fa-chart-line"></i>
                 @endif
-                <span class="brand-name ml-2">{{ $brandName }}</span>
+                {{-- <span class="brand-name ml-2">{{ $brandName }}</span> --}}
             </a>
 
             <!-- Mobile toggle button -->

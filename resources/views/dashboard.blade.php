@@ -164,10 +164,10 @@
             <div class="ld-top">
             <div class="ld-brand">
                 @if ($school->logo_url)<img src="{{ $school->logo_url }}" alt="" class="ld-brand-logo">@else<i class="fas fa-school fa-2x text-muted"></i>@endif
-                {{-- <div class="ld-brand-text">
+                <div class="ld-brand-text">
                     <div class="ld-name fit-one-line">{{ $school->name }}</div>
                     @if ($school->address)<div class="ld-addr">{{ $school->address }}</div>@endif
-                </div> --}}
+                </div>
             </div>
             {{-- department / shift / person reload the data without a page refresh; the institute reloads the page --}}
             <div class="ld-filter">
